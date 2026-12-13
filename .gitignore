@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+droughtlens/
+venv/
+.venv/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Large raw satellite and rainfall files
+*.tif
+*.tiff
+*.nc
+
+# Temporary files
+*.log
+.DS_Store
