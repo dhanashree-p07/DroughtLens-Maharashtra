@@ -18,7 +18,7 @@ https://github.com/dhanashree-p07/DroughtLens-Maharashtra
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 DroughtLens Maharashtra is an AI and geospatial analytics-based system designed to analyse historical rainfall patterns and satellite-derived vegetation information to assess drought-related agricultural stress.
 
@@ -26,7 +26,7 @@ The system integrates machine learning, rainfall analysis, Sentinel-2 NDVI data 
 
 It provides an interactive dashboard to explore rainfall trends, assess experimental drought-risk categories, visualise vegetation conditions and generate agricultural stress alerts.
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 - Analyse historical rainfall patterns across Maharashtra.
 - Estimate drought-related risk using machine learning.
@@ -36,7 +36,7 @@ It provides an interactive dashboard to explore rainfall trends, assess experime
 - Generate rule-based agricultural alerts and suggested actions.
 - Provide interactive maps, charts and what-if simulations.
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -52,7 +52,7 @@ It provides an interactive dashboard to explore rainfall trends, assess experime
 | Streamlit | Interactive dashboard |
 | Matplotlib | Data visualisation |
 
-## ✨ Key Features
+##  Key Features
 
 ### 1. Drought Risk Analysis
 - Historical rainfall analysis.
@@ -94,7 +94,7 @@ It provides an interactive dashboard to explore rainfall trends, assess experime
 - Dynamic stress-score calculation.
 - Instant experimental risk-level updates.
 
-## 📊 Dataset Information
+##  Dataset Information
 
 The project uses:
 
@@ -104,7 +104,7 @@ The project uses:
 - Processed rainfall and agricultural stress datasets.
 
 
-## ⚙️ Installation and Execution
+##  Installation and Execution
 
 ### Step 1: Clone the repository
 
@@ -146,7 +146,7 @@ streamlit run dashboard/app.py
 
 Open the local URL displayed in your terminal.
 
-## 🔬 Methodology
+##  Methodology
 
 1. Collect historical rainfall data.
 2. Process and analyse rainfall observations.
@@ -158,7 +158,7 @@ Open the local URL displayed in your terminal.
 8. Generate agricultural stress rankings and rule-based alerts.
 9. Visualise results through an interactive Streamlit dashboard.
 
-## ⚠️ Limitations
+##  Limitations
 
 - Risk categories and agricultural stress thresholds are experimental.
 - The current model's labels are derived from rainfall-deviation thresholds; its evaluation does not establish independent future drought-prediction accuracy.
@@ -167,7 +167,7 @@ Open the local URL displayed in your terminal.
 - Location assessments represent rainfall grid cells, not verified village-level boundaries.
 - Agricultural alerts are experimental and are not official government warnings.
 
-## 🚀 Future Scope
+##  Future Scope
 
 - Incorporate historical satellite vegetation datasets.
 - Expand monitoring to additional Maharashtra districts.
@@ -177,7 +177,7 @@ Open the local URL displayed in your terminal.
 - Integrate additional environmental indicators.
 - Validate the system against official drought assessments.
 
-## 👩‍💻 Developer
+##  Developer
 
 **Dhanashree Pansare**
 
